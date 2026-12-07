@@ -31,4 +31,4 @@ In the Godot editor install the matching **4.7.2 export templates**, then config
 
 ## Assets
 
-The included Noto Sans Arabic comes from [Google Fonts](https://github.com/google/fonts/tree/main/ofl/notosansarabic); see the [SIL Open Font License](assets/fonts/OFL.txt). Tiles and icon are original to this prototype.
+The included static Persian-focused subset of Noto Sans Arabic is derived from [Google Fonts](https://github.com/google/fonts/tree/main/ofl/notosansarabic); see the [SIL Open Font License](assets/fonts/OFL.txt). Tiles and icon are original to this prototype.
